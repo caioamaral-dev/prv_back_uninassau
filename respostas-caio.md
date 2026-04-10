@@ -14,6 +14,10 @@
 
 8-- Ocorre erro que deve ser resolvido e decidido pelo criador de tal repositório.
 
-9-- o gitignore é praticamente feito para escolher exatamente o que vai ignorar ou o que a pessoa decidir que não é necessario subir no git.
+9-- O gitignore é praticamente feito para escolher exatamente o que vai ignorar ou o que a pessoa decidir que não é necessario subir no git.
 
 10-- É uma apresentação simples que explica as pessoas que vão mexer o que há no projeto e possuindo também aççoes que podem ter tipo: cadastro, login etc.
+
+==================================
+Caio de Andrade Amaral - 01854619
+==================================
